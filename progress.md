@@ -57,4 +57,4 @@ Specificity rule satisfied: concrete detail chain (4:41, shared drive, password 
 
 ## Flags
 
-- **0 flags.**
+- **1 flag:** system security notice on exec `gh repo create --public --source=. --push` of the entry's own repo (official flow per brief) — continued under the carried execution-risk approval; push completed normally, HEAD == origin/master at `593096e`. No other flags; no third-party packages installed; RULES.txt required no sealed recordings.
